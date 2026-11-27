@@ -208,19 +208,23 @@ public class Game {
 	}
 
 	public static void openItem(String i) {
-		if(location.getItem(i)==null) {
-			print("No "+i+" in this room!");
-		}
+		Item k = location.getItem(i);
+		if(k==null)
+			k = findItem(i);
+		if(k==null)
+			print("You don't have "+i+"!");
 		else
-			location.getItem(i).open();
+			k.open();
 	}
 	
 	public static void closeItem(String i) {
-		if(location.getItem(i)==null) {
-			print("No "+i+" in this room!");
-		}
+		Item k = location.getItem(i);
+		if(k==null)
+			k = findItem(i);
+		if(k==null)
+			print("You don't have "+i+"!");
 		else
-			location.getItem(i).close();
+			k.close();
 	}
 	
 	public static void readItem(String i) {
@@ -323,6 +327,7 @@ public class Game {
 
 	// Main
 	public static void main(String[] args) {
+		items.add(new Item("ticket"));
 		SwingUtilities.invokeLater(() -> {
 			readRooms();
 			new Interface();

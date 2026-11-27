@@ -105,16 +105,16 @@ public class World {
 		observation.addExit(sleeper2, 2);
 		
 			//LOCKED ROOMS
-			//room08.setLocked(true);
+			room08.setLocked(true);
 			front.setLocked(true);
 		
 		
 		//ITEMS
-		car1.addItem("magazine", new Magazine()); //use to open br 1 *this won't be a key for later versions*
-		broom1.addItem("toiletpaper", new Item("toiletpaper")); //you can take this just because
-		//kitchen.addItem("corndog", new Item("corndog")); //you can take this just because
-		broom3.addItem("wallet", new Wallet()); //contains worried man's liscence
-		storage.addItem("keycard", new Keycard()); //use to open the front car
+		car1.addItem("magazine", new Magazine());
+		broom1.addItem("toiletpaper", new Item("toiletpaper"));
+		//kitchen.addItem("corndog", new Item("corndog"));
+		broom3.addItem("wallet", new Wallet()); 
+		storage.addItem("keycard", new Keycard());
 		
 			//Heavy Objects
 			Item seat = new Item("seat");

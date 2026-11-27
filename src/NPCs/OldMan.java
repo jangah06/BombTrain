@@ -3,12 +3,26 @@ package NPCs;
 import main.NPC;
 
 public class OldMan extends NPC{
+	int convoNumber = 0;
 	public OldMan() {
 		super("oldman");
 	}
 	
 	@Override
 	public void talk() {
+		switch(convoNumber) {
+			case 0:
+				talk0();
+				break;
+			case 1:
+				talk1();
+				break;
+			default:
+				talkfinal();
+		}
+	}
+	
+	public void talk0() {
 		say("Yeah, whaddya want?");
 		String[] s = {
 			"I was just wondering if you'd seen anything suspicious around here?",
@@ -32,4 +46,16 @@ public class OldMan extends NPC{
 				say("What? I can't hear you!");
 		}
 	}
-}
+	
+	public void talk1() {
+		
+	}
+	
+	public void talkfinal() {
+		switch(convoNumber) {
+			case 2:
+				
+				break;
+		}
+	}
+}//end all

@@ -17,7 +17,7 @@ public class Wallet extends Item{
 			Game.print("You open the wallet, but find nothing important.");
 		}
 		else {
-			Game.items.add(new Item("liscense"));
+			Game.items.add(new Item("debitcard"));
 			usedWall = true;
 			Game.print("You open the wallet and find the owner's driver's liscence. No money though. This guy is poor!");
 		}
