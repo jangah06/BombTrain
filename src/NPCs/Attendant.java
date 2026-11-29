@@ -21,6 +21,13 @@ public class Attendant extends NPC{
 				Game.getLocation().removeItem("suitcase");
 				given = true;
 				say("Alright sir, here's your suitcase.");
+			}else {
+				say("Yes sir, here's your suitcase.\n");
+				Game.print("You open your suitcase. "
+				+ "You see the shirts and pants you packed, "
+				+ "as well as the pairs of shoes and the flip-flops you squeezed in. "
+				+ "You don't need anything in it, so you give it back to the attendant.\n");
+				say("Yes sir, I can put that away for you!");
 			}
 		}
 		
@@ -65,11 +72,11 @@ public class Attendant extends NPC{
 					say("Why yes sir, but you'll have to show me your ticket first.");
 					break;
 				}else {
-					say("Yes sir, here's your suitcase.");
+					say("Yes sir, here's your suitcase.\n");
 					Game.print("You open your suitcase. "
 					+ "You see the shirts and pants you packed, "
 					+ "as well as the pairs of shoes and the flip-flops you squeezed in. "
-					+ "You don't need anything in it, so you give it back to the attendant.");
+					+ "You don't need anything in it, so you give it back to the attendant.\n");
 					say("Yes sir, I can put that away for you!");
 					break;
 				}

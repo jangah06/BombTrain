@@ -54,11 +54,13 @@ Sleeper 1
 The hallway here is narrow, and it is eerily silent.
 You suppose it's because people are trying to get sleep.
 Besides the light illuminating the walkway, the car is dark.
+You can make out 4 rooms, 2 on each side.
 The door to the kitchen is forward, and behind you is the door to the second sleeper car.
 #
 Sleeper 2
 The hallway here is narrow, and it is eerily silent.
 You suppose it's because people are trying to get sleep.
+You can make out 4 rooms, 2 on each side.
 The light to one of the rooms flickers.
 Creepy!
 The door to the first sleeper car is forward, and behind you is the door for the observation.
