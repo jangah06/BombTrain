@@ -4,6 +4,8 @@ import NPCs.Attendant;
 import NPCs.Child;
 import NPCs.Driver;
 import NPCs.OldMan;
+import NPCs.Cashier;
+import items.Bomb;
 import items.Keycard;
 import items.Magazine;
 import items.Wallet;
@@ -23,8 +25,8 @@ public class World {
 		Room broom2 = new Room("Bathroom 2", "This is the place where you go potty. Don't forget to wash your hands!");
 		Room broom3 = new Room("Bathroom 3", "This is the place where you go potty. Don't forget to wash your hands!");
 		
-		//Kitchen object
-		Room kitchen = new Room("Kitchen Car",
+		//Café object
+		Room Café = new Room("Café Car",
 				"This is where all the refreshments and food are stored for the passengers to buy.");
 		
 		//Sleeper1 and its cars objects
@@ -68,15 +70,15 @@ public class World {
 
 		car3.addExit(car2, 2);
 			car3.addExit(broom3, 1);
-			car3.addExit(kitchen, 3);
+			car3.addExit(Café, 3);
 			broom3.addExit(car3, 0);
 
-		//Kitchen exits
-		kitchen.addExit(car3, 2);
-		kitchen.addExit(sleeper1, 3);
+		//Café exits
+		Café.addExit(car3, 2);
+		Café.addExit(sleeper1, 3);
 
 		//Sleeper 1 exits
-		sleeper1.addExit(kitchen, 2);
+		sleeper1.addExit(Café, 2);
 			sleeper1.addExit(room01, 1);
 			sleeper1.addExit(room02, 0);
 			sleeper1.addExit(room03, 1);
@@ -119,7 +121,6 @@ public class World {
 		//ITEMS
 		car1.addItem("magazine", new Magazine());
 		broom1.addItem("toiletpaper", new Item("toiletpaper"));
-		//kitchen.addItem("corndog", new Item("corndog")); put in cashier class
 		broom3.addItem("wallet", new Wallet()); 
 		storage.addItem("keycard", new Keycard());
 		
@@ -127,8 +128,14 @@ public class World {
 			Item seat = new Item("seat");
 			seat.setCarry(false);
 			car1.addItem("seat", seat);
-			//room08.addItem("bomb", new Bomb());
-			//bomb.setCarry(false);
+			
+			Item bomb = new Bomb();
+			room08.addItem("bomb", bomb);
+			bomb.setCarry(false);
+			
+			Item menu = new Menu();
+			Café.addItem("menu", menu);
+			menu.setCarry(false);
 
 		
 		//NPCS
@@ -137,7 +144,7 @@ public class World {
 		car1.addNPC("child", new Child());
 		car2.addNPC("oldman", new OldMan());
 		//car3.addNPC("youngwoman", new YoungWoman());
-		//kitchen.addNPC("cashier", new Cashier());
+		Café.addNPC("cashier", new Cashier());
 		//room08.addNPC("deadman", new DeadMan());
 		//observatory.addNPC("worriedman", new WorriedMan());
 		//observatory.addNPC("tallman", new TallMan());
