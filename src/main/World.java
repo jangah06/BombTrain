@@ -105,6 +105,13 @@ public class World {
 		observation.addExit(sleeper2, 2);
 		
 			//LOCKED ROOMS
+			room01.setLocked(true);
+			room02.setLocked(true);
+			room03.setLocked(true);
+			room04.setLocked(true);
+			room05.setLocked(true);
+			room06.setLocked(true);
+			room07.setLocked(true);
 			room08.setLocked(true);
 			front.setLocked(true);
 		
@@ -112,7 +119,7 @@ public class World {
 		//ITEMS
 		car1.addItem("magazine", new Magazine());
 		broom1.addItem("toiletpaper", new Item("toiletpaper"));
-		//kitchen.addItem("corndog", new Item("corndog"));
+		//kitchen.addItem("corndog", new Item("corndog")); put in cashier class
 		broom3.addItem("wallet", new Wallet()); 
 		storage.addItem("keycard", new Keycard());
 		
@@ -129,10 +136,12 @@ public class World {
 		storage.addNPC("attendant", new Attendant());
 		car1.addNPC("child", new Child());
 		car2.addNPC("oldman", new OldMan());
-		//car3.addNPC("woman", new Woman());
+		//car3.addNPC("youngwoman", new YoungWoman());
 		//kitchen.addNPC("cashier", new Cashier());
 		//room08.addNPC("deadman", new DeadMan());
-		//observatory.addNPC("worriedman", new worriedman());
+		//observatory.addNPC("worriedman", new WorriedMan());
+		//observatory.addNPC("tallman", new TallMan());
+		//observatory.addNpc("baldman", new BaldMan());
 		return car1;
 	}
 }// end all

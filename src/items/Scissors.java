@@ -11,7 +11,7 @@ public class Scissors extends Item{
 	
 //	@Override
 //	public void use() {
-//		if (Game.getLocation().getRname().equals("Car 1")) {
+//		if (Game.getLocation().getRname().equals("Room 08")) {
 //			if (used) {
 //				Game.print("The bathroom is already unlocked!");
 //			} else {
@@ -20,6 +20,6 @@ public class Scissors extends Item{
 //				Game.print("Finally I can use the bathroom!");
 //			}
 //		} else
-//			Game.print("The magazine doesn't seem to work for this.");
+//			Game.print("You choose not to use your scissors on this.");
 //	}
 }// end all
