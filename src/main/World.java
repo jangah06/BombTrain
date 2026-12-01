@@ -9,6 +9,7 @@ import items.Bomb;
 import items.Keycard;
 import items.Magazine;
 import items.Wallet;
+import items.Menu;
 
 public class World {
 
@@ -26,7 +27,7 @@ public class World {
 		Room broom3 = new Room("Bathroom 3", "This is the place where you go potty. Don't forget to wash your hands!");
 		
 		//Café object
-		Room Café = new Room("Café Car",
+		Room Café = new Room("The Café",
 				"This is where all the refreshments and food are stored for the passengers to buy.");
 		
 		//Sleeper1 and its cars objects
