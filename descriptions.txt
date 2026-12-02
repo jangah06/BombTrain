@@ -1,6 +1,6 @@
 Front
 The driver stares confused at you as to how you even got in.
-The guages on the control stand spin about all kinds of ways,
+The gauges on the control stand spin about all kinds of ways,
 and you hear something about a bomb threat on the radio.
 You can see, through the front window, the tracks being illuminated by the train lights.
 The door to the Storage room stands behind you.
@@ -15,7 +15,7 @@ The driver's door is at the end of the hallway, and the passenger door, behind y
 Car 1
 You see a bunch of people, but the family of 5 stands out to you the most.
 You hear one of the younger children complaining and crying about something.
-On the floor you see a slightly crumpled Food Network magazine.
+On the floor you see a book of poems.
 The bathroom faces west, the storage door lies forward, and the second passenger door, behind you.
 #
 Car 2
@@ -45,8 +45,7 @@ The exit leads east, back to the passenger car.
 #
 The Café
 You're the only person in here, besides the cashier.
-The menu doesn't seem to have any food worth your while.
-A snack might be nice though; just like the corndog sitting in the food warmer.
+The menu sits above the cashier, filled with a lot of over-priced foods.
 The cashier seems tired and ready to be done with their shift.
 The door to the third passenger car is forward, and behind you is the door to the first sleeper car.
 #

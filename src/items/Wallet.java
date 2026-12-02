@@ -12,14 +12,15 @@ public class Wallet extends Item{
 	}
 	
 	@Override
-	public void use() {
+	public void open() {
 		if(usedWall) {
-			Game.print("You open the wallet, but find nothing important.");
+			Game.print("You open the wallet, but find nothing worth taking.");
 		}
 		else {
 			Game.items.add(new Item("debitcard"));
 			usedWall = true;
-			Game.print("You open the wallet and find the owner's driver's liscence. No money though. This guy is poor!");
+			Game.print("You open the wallet and find the owner's debit card."
+					+ " You hope they don't mind the splurge you're planning.");
 		}
 	}
 }

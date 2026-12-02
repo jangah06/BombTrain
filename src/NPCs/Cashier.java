@@ -6,6 +6,7 @@ import main.NPC;
 public class Cashier extends NPC{
 	private boolean given = false;
 	private int convoNumber = 0;
+	private int buy=0;
 
 	public Cashier() {
 		super("cashier");
@@ -14,15 +15,33 @@ public class Cashier extends NPC{
 	@Override
 	public void give(Item i) {
 		if(i.getItemName().equals("debitcard")) {
-			
-//			if(!given) {
-//				Game.items.add(new Item("corndog"));
-//				given = true;
-//				say("Here's your corndog dude.");
-//			}else {
-//				say("Dude...I already told you, you bought the last corndog!"
-//						+ "There's no more.");
-//			}
+			switch(buy) {
+				case 1:
+					if(!given) {
+						Game.items.add(new Item("corndog"));
+						given = true;
+						say("Here's your corndog dude.");
+						convoNumber = 11;
+					}else {
+						say("There's no more corndogs man.");
+					}
+					break;
+				case 2:
+					say("Alright, here you go.");
+					Game.items.add(new Item("cheeseburger"));
+					convoNumber = 12;
+					break;
+				case 3:
+					say("Alright, here you go.");
+					Game.items.add(new Item("doritos"));
+					convoNumber = 12;
+					break;
+				case 4:
+					say("Alright, here you go.");
+					Game.items.add(new Item("chickensandwich"));
+					convoNumber = 12;
+					break;
+			}		
 		}
 		else
 			say("Uhh you can't pay with this. "
@@ -37,9 +56,6 @@ public class Cashier extends NPC{
 				break;
 			case 1:
 				talk1();
-				break;
-			case 2:
-				
 				break;
 			default:
 				talkfinal();
@@ -67,10 +83,10 @@ public class Cashier extends NPC{
 				convoNumber = 1;
 				break;
 			case 2:
-				say("Uhh...I've never seen anyone buy any of these corndogs, "
-						+ "so I guess you can have the last one.");
-				Game.items.add(new Item("corndog"));
-				convoNumber = 11;
+				say("Uhh...I've never seen anyone buy any of these corndogs. "
+						+ "I can't give it to you for free, but"
+						+ "I'll let you buy it for $0.01");
+				buy=1;
 				break;
 			case 3:
 				say("Yeah, I am. And on top of that, "
@@ -85,20 +101,23 @@ public class Cashier extends NPC{
 	public void talk1() {
 		say("Have you made your mind yet?");
 		String[] s = {
-			"",
-			"",
-			""
+			"Yeah, I'll get a cheeseburger.",
+			"Yeah, I'll get one bag of red Doritos.",
+			"Yeah, I'll get a chicken sandwich."
 		};//end array
 		int option = getResponse(s);
 		switch(option) {
 			case 1:
-				say("");
+				buy=2;
+				say("Welp, that'll be $8.00");
 				break;
 			case 2:
-				say("");
+				buy=3;
+				say("Welp, that'll be $3.00");
 				break;
 			case 3:
-				say("");
+				buy=4;
+				say("Welp, that'll be $8.50");
 				break;
 			default:
 				say("Whaa?");
@@ -115,16 +134,16 @@ public class Cashier extends NPC{
 		int option = getResponse(s);
 		switch(option) {
 			case 1:
-				say("Philly to Las Vegas huh?");
-				convoNumber = 0;
+				say("Philly to Boston huh?");
+				convoNumber = 14;
 				break;
 			case 2:
-				say("Philly to San Antonio huh?");
-				convoNumber = 0;
+				say("Philly to Pitsburgh huh?");
+				convoNumber = 15;
 				break;
 			case 3:
 				say("Philly to Atlanta huh?");
-				convoNumber = 0;
+				convoNumber = 13;
 				break;
 			default:
 				say("Whaa?");
@@ -137,6 +156,16 @@ public class Cashier extends NPC{
 				say("Yeah yeah you're welcome.");
 				break;
 			case 12:
+				say("Thank you, come again.");
+				break;
+			case 13:
+				say("I'm glad this isn't nonstop.");
+				break;
+			case 14:
+				say("I hate boston. The people there are mean.");
+				break;
+			case 15:
+				say("Is there, like, anything to do there?.");
 				break;
 		}
 	}
