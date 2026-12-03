@@ -1,9 +1,13 @@
 package main;
 
 import NPCs.Attendant;
+import NPCs.BaldMan;
 import NPCs.Child;
 import NPCs.Driver;
 import NPCs.OldMan;
+import NPCs.TallMan;
+import NPCs.WorriedMan;
+import NPCs.YoungWoman;
 import NPCs.Cashier;
 import items.Bomb;
 import items.Keycard;
@@ -144,12 +148,12 @@ public class World {
 		storage.addNPC("attendant", new Attendant());
 		car1.addNPC("child", new Child());
 		car2.addNPC("oldman", new OldMan());
-		//car3.addNPC("youngwoman", new YoungWoman());
+		car3.addNPC("youngwoman", new YoungWoman());
 		Café.addNPC("cashier", new Cashier());
 		//room08.addNPC("deadman", new DeadMan());
-		//observatory.addNPC("worriedman", new WorriedMan());
-		//observatory.addNPC("tallman", new TallMan());
-		//observatory.addNpc("baldman", new BaldMan());
+		observation.addNPC("worriedman", new WorriedMan());
+		observation.addNPC("tallman", new TallMan());
+		observation.addNPC("baldman", new BaldMan());
 		return car1;
 	}
 }// end all
