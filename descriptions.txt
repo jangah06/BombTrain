@@ -49,20 +49,35 @@ The menu sits above the cashier, filled with a lot of over-priced foods.
 The cashier seems tired and ready to be done with their shift.
 The door to the third passenger car is forward, and behind you is the door to the first sleeper car.
 #
-Sleeper 1
+Sleeper Car 1
 The hallway here is narrow, and it is eerily silent.
 You suppose it's because people are trying to get sleep.
 Besides the light illuminating the walkway, the car is dark.
 You can make out 4 rooms, 2 on each side.
 The door to the kitchen is forward, and behind you is the door to the second sleeper car.
 #
-Sleeper 2
+Sleeper Car 1 West Side
+The west side of this car.
+#
+Sleeper Car 1 East Side
+The east side of this car.
+#
+Sleeper Car 2
 The hallway here is narrow, and it is eerily silent.
 You suppose it's because people are trying to get sleep.
 You can make out 4 rooms, 2 on each side.
 The light to one of the rooms flickers.
 Creepy!
 The door to the first sleeper car is forward, and behind you is the door for the observation.
+#
+Sleeper Car 2 West Side
+The west side of this car.
+#
+Sleeper Car 2 East Side
+The east side of this car.
+#
+Room 08
+bomb
 #
 Observation
 A few people are in here kicking it back.
