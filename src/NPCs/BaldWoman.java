@@ -2,8 +2,8 @@ package NPCs;
 
 import main.NPC;
 
-public class BaldMan extends NPC{
-	public BaldMan() {
+public class BaldWoman extends NPC{
+	public BaldWoman() {
 		super("baldman");
 	}
 	@Override

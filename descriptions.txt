@@ -1,87 +1,110 @@
 Front
-The driver stares confused at you as to how you even got in.
-The gauges on the control stand spin about all kinds of ways,
-and you hear something about a bomb threat on the radio.
-You can see, through the front window, the tracks being illuminated by the train lights.
-The door to the Storage room stands behind you.
+The driver stares at you with a mixture of confusion and disbelief, seemingly unable to understand how you managed to get aboard the train in the first place. His attention keeps shifting between you and the control stand.
+
+The gauges and dials spin erratically, their needles jumping from one reading to another. A crackling voice comes through the radio. Most of the transmission is difficult to make out, but a few words catch your attention: something about a bomb threat. The driver seems too distracted by the malfunctioning equipment to explain anything.
+
+Through the wide front window, the train lights illuminate the tracks ahead, revealing little more than an endless stretch of darkness. Snow rushes past on both sides, occasionally catching the light before disappearing into the night.
+
+Behind you stands the door to the Storage room. The driver doesn't seem particularly interested in letting you wander around.
 #
 Storage
-The normal paying customers' belongings can be found here.
-The racks on the walls are filled with suitcases covered in all types of colors.
-One of the attendants waves at you as you walk by.
-You see what looks like a keycard lying on the floor.
-The driver's door is at the end of the hallway, and the passenger door, behind you.
+This appears to be where the belongings of the train's paying customers are kept. Suitcases of all shapes, sizes, and colors line the racks along the walls. Some are neatly arranged, while others look as though they were shoved into place in a hurry. All the bags have identification tags hanging from their handles, and you notice various personal belongings scattered across the shelves. The room smells faintly of leather, dust, and the stale air of luggage that hasn't been opened in a while.
+
+One of the attendants waves at you as you enter. They seem relatively calm, although their attention quickly returns to the work in front of them.
+
+At the far end of the hallway is the driver's door. Behind you is the passenger door, leading back into the train.
 #
 Car 1
-You see a bunch of people, but the family of 5 stands out to you the most.
-You hear one of the younger children complaining and crying about something.
-On the floor you see a book of poems.
-The bathroom faces west, the storage door lies forward, and the second passenger door, behind you.
+Several passengers occupy this car, most of them keeping to themselves. However, an old man sitting nearby stands out from the crowd. He mutters under his breath, seemingly unhappy with just about everything around him. You catch a few comments about the weather as he continues to grumble. His attention occasionally drifts toward the windows, where the falling snow can be seen gathering along the edges of the glass.
+
+Outside, small flakes of snow drift through the darkness, illuminated briefly by the passing lights. Inside, the heating keeps the passenger car comfortably warm, creating an unusual contrast with the freezing conditions beyond the windows.
+
+The bathroom is to the west. The first passenger door is forward, while the third passenger door is behind you.
 #
 Car 2
-You see a bunch of people, but the old man stands out to you the most.
-You hear him grumbling about some shady individual.
-The bathroom faces west, the first passenger door lies forward, and the third, behind you.
+A number of passengers are scattered throughout the car, some sitting quietly while others carry on with their conversations. Despite the relatively ordinary atmosphere, one passenger immediately catches your attention: a young child standing in the middle of the aisle. He appears to be upset about something, complaining and occasionally breaking into tears. His voice carries through the car, drawing a few irritated glances from the other passengers. Whatever is bothering him, he doesn't seem interested in keeping it to himself.
+
+On the floor nearby lies a book of poems. Its cover looks worn, and the pages appear slightly yellowed from age. It seems rather out of place among the everyday belongings of the passengers. You find yourself curious about who it might belong to.
+
+The bathroom is to the west. The Storage room door is forward, while the second passenger door is behind you.
 #
 Car 3
-You see a bunch of people, but the young woman stands out to you the most.
-She looks concerned and distressed about something.
-She locks eyes with you seemingly asking for help.
-You see someone's wallet lying on the floor, calling for you to take it.
-The bathroom faces west, the second passenger door lies forward, and the kitchen, behind you.
+A handful of passengers sit throughout the car, but a young woman immediately draws your attention. Her appearance seems noticeably different from everyone else's, particularly her outfit. While the other passengers are dressed for an ordinary train ride, she seems almost out of place.
+
+She sits quietly, appearing relatively uninterested in the people around her. Every now and then, her attention shifts toward the surrounding passengers, as though she is observing something. It's difficult to tell whether she's simply passing the time or keeping an eye on something in particular.
+
+The bathroom is to the west. The second passenger door is forward, while the kitchen is behind you.
 #
 Bathroom 1
-There's a funky smell in the air, and the last occupiers seem to have left water on the sink counter.
-There is toilet paper here, although the rack is halfway used.
+The moment you step inside, an unpleasant smell hits you. The bathroom looks as though its previous occupants weren't particularly concerned with cleaning up after themselves. Water has been left sitting across the sink counter, forming small puddles around the faucet. A few droplets have even made their way onto the floor. The mirror is slightly smudged, and the room feels damp and poorly ventilated. There is toilet paper available, although the roll is already halfway used. It's not exactly the most welcoming bathroom, but at least it has the necessities.
+
 The exit leads east, back to the passenger car.
 #
 Bathroom 2
-This bathroom is quite clean, although for some reason there is no toilet paper!
+Compared to the other bathrooms, this one is surprisingly clean. The sink is dry, the mirror is free of noticeable smudges, and the floor appears to have been recently cleaned. Everything seems to be in its proper place, making the bathroom feel almost unused. However, one rather important detail is missing: there is absolutely no toilet paper. The empty holder on the wall suggests that someone either forgot to replace the roll or used the last of it. Either way, you're out of luck.
+
 The exit leads east, back to the passenger car.
 #
 Bathroom 3
-This bathroom is quite clean, although for some reason there is no toilet paper!
+This bathroom is also surprisingly clean. The sink and counter have been wiped down, the mirror is clear, and there doesn't appear to be any water or dirt left behind by previous occupants. As with the other bathroom, however, there is no toilet paper. The empty holder on the wall is a disappointing sight.
+
+Something else catches your attention as you look around. A wallet has been left sitting on the sink counter, seemingly forgotten by whoever was last in here. It looks like there's something inside.
+
 The exit leads east, back to the passenger car.
 #
 The Café
-You're the only person in here, besides the cashier.
-The menu sits above the cashier, filled with a lot of over-priced foods.
-The cashier seems tired and ready to be done with their shift.
-The door to the third passenger car is forward, and behind you is the door to the first sleeper car.
+The café is unusually quiet. You're the only customer in the room, aside from the cashier standing behind the counter. The gentle hum of the train can be heard beneath the faint noise of the heating system.
+
+Above the cashier hangs a menu displaying a variety of food and drinks. There's a decent selection, although the prices seem rather unreasonable for what you're getting. A few items are listed with prices that make you wonder whether anyone actually buys them.
+
+The cashier looks exhausted. They lean against the counter, occasionally glancing toward the menu or down at something out of sight. Their expression suggests they've been dealing with customers all day and are more than ready for their shift to end.
+
+The door to the third passenger car is forward. Behind you is the door to the first sleeper car.
 #
 Sleeper Car 1
-The hallway here is narrow, and it is eerily silent.
-You suppose it's because people are trying to get sleep.
-Besides the light illuminating the walkway, the car is dark.
-You can make out 4 rooms, 2 on each side.
-The door to the kitchen is forward, and behind you is the door to the second sleeper car.
+The hallway is noticeably narrower than the passenger cars, with just enough room for people to comfortably pass one another. Unlike the rest of the train, however, this area is almost completely silent.
+
+You assume most of the passengers are trying to get some sleep. The doors to the individual rooms remain closed, and there's little indication of activity coming from behind them. The only real source of light comes from the fixtures lining the ceiling, illuminating the walkway with a dim, somewhat dull glow. Beyond that narrow strip of light, the rest of the car feels dark and isolated.
+
+Looking down the hallway, you can make out four individual rooms, two on each side. The doors are all closed, and the hallway seems almost abandoned. The door to the kitchen is forward, while behind you is the door to the second sleeper car.
 #
 Sleeper Car 1 West Side
-The west side of this car.
+This is the west side of the first sleeper car. Two individual rooms sit along this side of the hallway, their doors facing the narrow walkway. The lighting is dim, and the silence makes the area feel almost deserted. You can faintly hear the movement of the train beyond the walls, along with the occasional creak of the carriage as it travels over the tracks. There isn't much to see from the hallway, and the closed doors give you little indication of what might be happening inside.
 #
 Sleeper Car 1 East Side
-The east side of this car.
+This is the east side of the first sleeper car. Two individual rooms sit along this side of the hallway, directly opposite the rooms on the west side. The dim lighting casts long shadows across the floor, making the already narrow hallway feel even more confined. Everything is quiet, with no obvious signs of movement from the rooms. Most of the passengers appear to be asleep. You get the feeling that making too much noise here wouldn't be appreciated.
 #
 Sleeper Car 2
-The hallway here is narrow, and it is eerily silent.
-You suppose it's because people are trying to get sleep.
-You can make out 4 rooms, 2 on each side.
-The light to one of the rooms flickers.
-Creepy!
-The door to the first sleeper car is forward, and behind you is the door for the observation.
+The hallway here is just as narrow and quiet as the previous sleeper car. Most of the passengers seem to be asleep, leaving very little activity throughout the carriage. Dim ceiling lights illuminate the walkway, although the corners remain shrouded in shadow. Four individual rooms can be seen along the hallway, two on each side. Their doors remain closed, and the silence is occasionally interrupted by the faint sounds of the train moving.
+
+One detail, however, catches your attention. The light coming from one of the rooms flickers irregularly, briefly brightening before dimming again. It's rather unsettling. Perhaps there's something wrong with the wiring, or perhaps something else is going on. Creepy!
+
+The door to the first sleeper car is forward, while behind you is the door to the observation.
 #
 Sleeper Car 2 West Side
-The west side of this car.
+This is the west side of the second sleeper car. Two individual rooms line the hallway, their doors standing quietly beneath the dim overhead lighting. The area feels particularly isolated. There are no passengers walking around, and the only sounds you can hear are the faint vibrations of the train and the occasional creak of the floor beneath your feet.
+
+One of the rooms gives off an unusual feeling, although you can't quite put your finger on why. Everything appears normal from the outside, but the silence makes you hesitant to linger.
 #
 Sleeper Car 2 East Side
-The east side of this car.
+This is the east side of the second sleeper car. Two individual rooms sit along the hallway, with the dim lighting casting shadows across their doors. The atmosphere is just as unsettling as the other side of the carriage. You can hear the faint humming of the overhead lights and the steady rumble of the train beneath you.
+
+One of the room lights continues to flicker, briefly illuminating the hallway before fading again. It's difficult to tell whether anyone is inside, but something about it doesn't feel right.
 #
 Room 08
-bomb
+The moment you step inside, you're met with a horrifying sight. A dead body lies motionless on the floor, its presence immediately bringing the room to an uncomfortable silence.
+
+For a moment, you struggle to process what you're looking at. The room feels unnaturally still, and the usual sounds of the train seem distant. Whatever happened here, it certainly wasn't an accident.
+
+Then, something else catches your eye. Next to the body is an object wrapped in several layers of plastic and duct tape. The material has been tightly secured, concealing whatever might be underneath. Its shape and the way it's been packaged make you increasingly suspicious. You take a cautious step closer, trying to make sense of what you're seeing. You think to yourself, "Is that a C4? IS THAT A BOMB?!"
 #
 Observation
-A few people are in here kicking it back.
-You even see someone sleeping.
-It's quiet in here, and the moon brings a sort of peace.
+A few passengers are scattered throughout the observation car, seemingly enjoying the peaceful atmosphere. Unlike the rest of the train, this area feels relatively spacious, with large windows allowing you to look out into the surrounding darkness.
+
+Among the passengers, a few people stand out. 
+There's a bald woman sitting quietly, a man who is unusually tall, and another man whose worried expression makes him look rather uncomfortable. A fourth passenger appears to be asleep, their head resting fully backward as they sit parallel to the window. They don't seem particularly bothered by the movement of the train.
+
+Outside, the moon hangs over the snowy landscape, casting a pale glow across the passing scenery. The falling snow catches the moonlight, creating a strangely peaceful view.
+
 The door forward leads back to the second sleeper car.
 #

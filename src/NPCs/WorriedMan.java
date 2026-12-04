@@ -9,9 +9,8 @@ import main.World;
 public class WorriedMan extends NPC{
 	private int convoNumber = 0;
 	private Room room08;
-	public WorriedMan(Room r) {
+	public WorriedMan(Room room08) {
 		super("worriedman");
-		room08 = r;
 	}
 	
 	@Override

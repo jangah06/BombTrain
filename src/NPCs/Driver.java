@@ -3,10 +3,11 @@ package NPCs;
 import javax.swing.JOptionPane;
 
 import main.NPC;
+import main.Room;
 
 public class Driver extends NPC{
 	int convoNumber = 0;
-	public Driver() {
+	public Driver(Room room08) {
 		super("driver");
 	}
 

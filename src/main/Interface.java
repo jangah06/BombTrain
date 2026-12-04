@@ -81,7 +81,7 @@ public class Interface extends JFrame {
         roomDescriptionArea.setEditable(false);
         roomDescriptionArea.setLineWrap(true);
         roomDescriptionArea.setWrapStyleWord(true);
-        roomDescriptionArea.setFont(new Font("SansSerif", Font.PLAIN, 21));
+        roomDescriptionArea.setFont(new Font("SansSerif", Font.PLAIN, 18));
         roomDescriptionArea.setForeground(NEON_PINK);
         roomDescriptionArea.setBackground(PANEL_GRAY);
         roomDescriptionArea.setMargin(new Insets(20, 22, 20, 22));

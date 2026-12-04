@@ -259,7 +259,7 @@ public class Game {
 				String rD = "";
 				line = fileScan.nextLine();
 				while (!line.equals("#")) {
-					rD += line + " ";
+					rD += line + "\n";
 					line = fileScan.nextLine();
 				}
 				rooms.put(rN, rD);
