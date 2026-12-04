@@ -70,9 +70,11 @@ Looking down the hallway, you can make out four individual rooms, two on each si
 #
 Sleeper Car 1 West Side
 This is the west side of the first sleeper car. Two individual rooms sit along this side of the hallway, their doors facing the narrow walkway. The lighting is dim, and the silence makes the area feel almost deserted. You can faintly hear the movement of the train beyond the walls, along with the occasional creak of the carriage as it travels over the tracks. There isn't much to see from the hallway, and the closed doors give you little indication of what might be happening inside.
+Room 02 is to the north, and Room 01 to the south.
 #
 Sleeper Car 1 East Side
 This is the east side of the first sleeper car. Two individual rooms sit along this side of the hallway, directly opposite the rooms on the west side. The dim lighting casts long shadows across the floor, making the already narrow hallway feel even more confined. Everything is quiet, with no obvious signs of movement from the rooms. Most of the passengers appear to be asleep. You get the feeling that making too much noise here wouldn't be appreciated.
+Room 04 is to the north, and Room 03 to the south.
 #
 Sleeper Car 2
 The hallway here is just as narrow and quiet as the previous sleeper car. Most of the passengers seem to be asleep, leaving very little activity throughout the carriage. Dim ceiling lights illuminate the walkway, although the corners remain shrouded in shadow. Four individual rooms can be seen along the hallway, two on each side. Their doors remain closed, and the silence is occasionally interrupted by the faint sounds of the train moving.
@@ -85,11 +87,14 @@ Sleeper Car 2 West Side
 This is the west side of the second sleeper car. Two individual rooms line the hallway, their doors standing quietly beneath the dim overhead lighting. The area feels particularly isolated. There are no passengers walking around, and the only sounds you can hear are the faint vibrations of the train and the occasional creak of the floor beneath your feet.
 
 One of the rooms gives off an unusual feeling, although you can't quite put your finger on why. Everything appears normal from the outside, but the silence makes you hesitant to linger.
+Room 06 is to the north, and Room 05 to the south.
 #
 Sleeper Car 2 East Side
 This is the east side of the second sleeper car. Two individual rooms sit along the hallway, with the dim lighting casting shadows across their doors. The atmosphere is just as unsettling as the other side of the carriage. You can hear the faint humming of the overhead lights and the steady rumble of the train beneath you.
 
 One of the room lights continues to flicker, briefly illuminating the hallway before fading again. It's difficult to tell whether anyone is inside, but something about it doesn't feel right.
+
+Room 08 is to the north, and Room 07 to the south.
 #
 Room 08
 The moment you step inside, you're met with a horrifying sight. A dead body lies motionless on the floor, its presence immediately bringing the room to an uncomfortable silence.

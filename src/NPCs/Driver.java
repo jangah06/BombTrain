@@ -87,7 +87,7 @@ public class Driver extends NPC{
 			case 2:
 				say("I've already called security you imposter!");
 				JOptionPane.showMessageDialog(null, "You get escorted out by security.\n"
-						+ "Once you get to your destination you're informed that you've been/n"
+						+ "Once you get to your destination you're informed that you've been\n"
 						+ "banned from riding this train for life!");
 				System.exit(0);
 				break;

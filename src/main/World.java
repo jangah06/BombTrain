@@ -89,37 +89,37 @@ public class World {
 		//Sleeper 1 exits
 		sleeper1.addExit(Café, 2);
 			sleeper1.addExit(sleeper1w, 1);
-				sleeper1w.addExit(room01, 2);
-				sleeper1w.addExit(room02, 3);
+				sleeper1w.addExit(room01, 3);
+				sleeper1w.addExit(room02, 2);
 				sleeper1w.addExit(sleeper1, 0);
 				
 			sleeper1.addExit(sleeper1e, 0);
-				sleeper1e.addExit(room03, 2);
-				sleeper1e.addExit(room04, 3);
+				sleeper1e.addExit(room03, 3);
+				sleeper1e.addExit(room04, 2);
 				sleeper1e.addExit(sleeper1, 1);
 			
-			room01.addExit(sleeper1w, 3);
-			room02.addExit(sleeper1w, 2);
-			room03.addExit(sleeper1e, 3);
-			room04.addExit(sleeper1e, 2);
+			room01.addExit(sleeper1w, 2);
+			room02.addExit(sleeper1w, 3);
+			room03.addExit(sleeper1e, 2);
+			room04.addExit(sleeper1e, 3);
 		sleeper1.addExit(sleeper2, 3);
 
 		//Sleeper 2 exits
 		sleeper2.addExit(sleeper1, 2);
 			sleeper2.addExit(sleeper2w, 1);
-				sleeper2w.addExit(room05, 2);
-				sleeper2w.addExit(room06, 3);
+				sleeper2w.addExit(room05, 3);
+				sleeper2w.addExit(room06, 2);
 				sleeper2w.addExit(sleeper2, 0);
 				
 			sleeper2.addExit(sleeper2e, 0);
-				sleeper2e.addExit(room07, 2);
-				sleeper2e.addExit(room08, 3);
+				sleeper2e.addExit(room07, 3);
+				sleeper2e.addExit(room08, 2);
 				sleeper2e.addExit(sleeper2, 1);
 	
-			room05.addExit(sleeper2w, 3);
-			room06.addExit(sleeper2w, 2);
-			room07.addExit(sleeper2e, 3);
-			room08.addExit(sleeper2e, 2);
+			room05.addExit(sleeper2w, 2);
+			room06.addExit(sleeper2w, 3);
+			room07.addExit(sleeper2e, 2);
+			room08.addExit(sleeper2e, 3);
 		sleeper2.addExit(observation, 3);
 
 		//Observation exits

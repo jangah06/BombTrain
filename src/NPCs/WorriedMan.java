@@ -9,8 +9,9 @@ import main.World;
 public class WorriedMan extends NPC{
 	private int convoNumber = 0;
 	private Room room08;
-	public WorriedMan(Room room08) {
+	public WorriedMan(Room r) {
 		super("worriedman");
+		room08 = r;
 	}
 	
 	@Override
@@ -19,8 +20,8 @@ public class WorriedMan extends NPC{
 			Game.items.remove(i);
 			room08.setLocked(false);
 			say("Tha- thank you so so much!"
-					+ "You didn't use my card right? I'm"
-					+ "kinda on a tight budget right now.");
+					+ " You didn't use my card right? I'm"
+					+ " kinda on a tight budget right now.");
 			convoNumber = 2;
 		}
 		else {
