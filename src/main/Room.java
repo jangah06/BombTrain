@@ -55,6 +55,10 @@ public class Room implements Serializable{
 	public void setLocked(boolean locked) {
 		this.locked = locked;
 	}
+	
+	public void setLocked(Room r, boolean locked) {
+		this.locked = locked;
+	}
 	//For item class
 	public void addItem(String iN, Item i) {
 		items.put(iN, i);

@@ -133,7 +133,7 @@ public class World {
 			room05.setLocked(true);
 			room06.setLocked(true);
 			room07.setLocked(true);
-			//room08.setLocked(true);
+			room08.setLocked(true);
 			front.setLocked(true);
 		
 		
@@ -141,7 +141,7 @@ public class World {
 		car1.addItem("magazine", new Magazine());
 		broom1.addItem("toiletpaper", new Item("toiletpaper"));
 		broom3.addItem("wallet", new Wallet()); 
-		storage.addItem("keycard", new Keycard());
+		
 		
 			//Heavy Objects
 			Item seat = new Item("seat");
@@ -164,8 +164,8 @@ public class World {
 		car2.addNPC("oldman", new OldMan());
 		car3.addNPC("youngwoman", new YoungWoman());
 		Café.addNPC("cashier", new Cashier());
-		//room08.addNPC("deadman", new DeadMan());
-		observation.addNPC("worriedman", new WorriedMan());
+		room08.addNPC("deadman", new NPC("deadman"));
+		observation.addNPC("worriedman", new WorriedMan(room08));
 		observation.addNPC("tallman", new TallMan());
 		observation.addNPC("baldman", new BaldMan());
 		return car1;

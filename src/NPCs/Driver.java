@@ -1,5 +1,7 @@
 package NPCs;
 
+import javax.swing.JOptionPane;
+
 import main.NPC;
 
 public class Driver extends NPC{
@@ -45,7 +47,7 @@ public class Driver extends NPC{
 				convoNumber = 3;
 				break;
 			default:
-				say("Come again?");
+				say("Huhh?");
 		}
 	}
 	
@@ -60,7 +62,10 @@ public class Driver extends NPC{
 		switch(option) {
 			case 1:
 				say("Well, I guess one search couldn't hurt.");
-				convoNumber = 11;
+				JOptionPane.showMessageDialog(null, "Security is sent out and in Room 08 of the second sleeper car"
+						+ "\na bomb is discovered. The train stops at the nearest station, and the"
+						+ "\nbomb squad is able to successfully diffuse the bomb.");
+				System.exit(0);
 				break;
 			case 2:
 				say("I've always told people that social media is dangerous, "
@@ -72,20 +77,21 @@ public class Driver extends NPC{
 				convoNumber = 13;
 				break;
 			default:
-				say("Come again?");
+				say("Huhh?");
 		}
 	}
 	
 	public void talkfinal() {
 		switch(convoNumber) {
 			case 2:
-				say("I've already called the police you imposter!");
+				say("I've already called security you imposter!");
+				JOptionPane.showMessageDialog(null, "You get escorted out by security.\n"
+						+ "Once you get to your destination you're informed that you've been/n"
+						+ "banned from riding this train for life!");
+				System.exit(0);
 				break;
 			case 3:
 				say("Didn't I tell you to get lost?!");
-				break;
-			case 11:
-				say("Good looking out champ!");
 				break;
 			case 12:
 				say("It's the government! They're spying on us!");

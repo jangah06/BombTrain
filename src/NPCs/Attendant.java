@@ -1,4 +1,5 @@
 package NPCs;
+
 import items.Suitcase;
 import main.Game;
 import main.Item;
@@ -15,10 +16,7 @@ public class Attendant extends NPC{
 	public void give(Item i) {
 		if(i.getItemName().equals("ticket")) {
 			if(!given) {
-				Item suitcase = new Suitcase();
-				Game.getLocation().addItem("suitcase", suitcase);
-				Game.items.add(suitcase);
-				Game.getLocation().removeItem("suitcase");
+				Game.items.add(new Suitcase());
 				given = true;
 				say("Alright sir, here's your suitcase.");
 			}else {

@@ -3,17 +3,22 @@ package NPCs;
 import main.Game;
 import main.Item;
 import main.NPC;
+import main.Room;
+import main.World;
 
 public class WorriedMan extends NPC{
 	private int convoNumber = 0;
-	public WorriedMan() {
+	private Room room08;
+	public WorriedMan(Room r) {
 		super("worriedman");
+		room08 = r;
 	}
 	
 	@Override
 	public void give(Item i) {
 		if(i.getItemName().equals("wallet")) {
 			Game.items.remove(i);
+			room08.setLocked(false);
 			say("Tha- thank you so so much!"
 					+ "You didn't use my card right? I'm"
 					+ "kinda on a tight budget right now.");
@@ -48,7 +53,7 @@ public class WorriedMan extends NPC{
 		switch(option) {
 			case 1:
 				say("Wha- uh, um, thank you anyways!");
-				convoNumber = 0;
+				convoNumber = 3;
 				break;
 			case 2:
 				say("It's brown, and thin, and very, very clean,"
@@ -62,7 +67,7 @@ public class WorriedMan extends NPC{
 						+ "Thank you, thank you! Well, um, "
 						+ "I'll go search for it. Thank you so "
 						+ "much!");
-				convoNumber = 0;
+				convoNumber = 4;
 				break;
 			default:
 				say("Um, sorry, could you repeat that again, "
@@ -102,11 +107,11 @@ public class WorriedMan extends NPC{
 			switch(option) {
 				case 1:
 					say("Oh nooo!");
-					convoNumber = 11;
+					convoNumber = 21;
 					break;
 				case 2:
-					say("Well");
-					convoNumber = 12;
+					say("Well, I guess that's alright.");
+					convoNumber = 22;
 					break;
 				default:
 					say("Um, sorry, could you repeat that again, "
@@ -126,6 +131,18 @@ public class WorriedMan extends NPC{
 			case 2:
 				say("Wait where is my card?");
 				talk2();
+				break;
+			case 21:
+				say("Not againn!");
+				break;
+			case 22:
+				say("Thanks anyway!");
+				break;
+			case 3:
+				say("Sorry I ever bothered you.");
+				break;
+			case 4:
+				say("Thank you thank you thank you!");
 				break;
 		}
 	}

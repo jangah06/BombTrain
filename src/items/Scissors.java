@@ -35,16 +35,21 @@ public class Scissors extends Item{
 					case 1:
 						Game.print("You decide to cut the red wire...\n"
 								+ "The train explodes killing everyone.");
-						throw new RuntimeException("You died...");
+						JOptionPane.showMessageDialog(null, "You died...");
+						System.exit(0);
 					case 2:
 						Game.print("You decide to cut the blue wire...\n"
 								+ "The train explodes killing everyone.");
-						throw new RuntimeException("You died...");
+						JOptionPane.showMessageDialog(null, "You died...");
+						System.exit(0);
 					case 3:
 						Game.print("You decide to cut the green wire...\n"
 								+ "You give a big sigh, and realize "
 								+ "that you'll live to see another day.");
-						throw new RuntimeException("You saved everyone!");
+						JOptionPane.showMessageDialog(null, "You saved everyone! "
+								+ "Police arrived shortly after and promptly evacuated "
+								+ "everyone.\nThe culprit remains at large...");
+						System.exit(0);
 					default:
 						Game.print("You panic and decide to "
 								+ "think your options through.");
